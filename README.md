@@ -292,3 +292,12 @@ están en `.gitignore`. No los compartas sin revisarlos.
   <https://github.com/bq/cervantes>. Ficheros clave: `bqWizard/src/WebWizard.cpp`,
   `QBookApp/src/QBookApp.cpp` (`syncRequesterServices`) y
   `bqViewer/src/Dictionary.cpp`.
+
+## Licencia
+
+Este proyecto se publica bajo la licencia [MIT](LICENSE). Puedes usarlo, modificarlo
+y redistribuirlo libremente, sin garantía de ningún tipo.
+
+La licencia cubre solo el código de este repositorio (el servidor y sus scripts). **No**
+cubre el firmware de BQ ni el código fuente de la aplicación de los Cervantes, que tienen
+sus propios titulares y licencias (el fuente abierto de BQ es GPL; ver Referencias).
