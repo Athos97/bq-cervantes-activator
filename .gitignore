@@ -1,0 +1,14 @@
+# Registros y capturas: contienen el nº de serie, la clave pública del lector
+# y el tráfico de lo que se conecte al AP
+peticiones.jsonl
+*.log
+*.pcap
+*.pcapng
+
+# Certificado y clave TLS generados por genera_cert.py
+certificado.pem
+clave.pem
+*.pem
+
+__pycache__/
+*.pyc
