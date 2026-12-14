@@ -151,7 +151,7 @@ Si tu interfaz no se llama `wlan0`, ajusta `interface=` en `dnsmasq-standalone.c
 - **La pantalla se queda en blanco tras pulsar "Activar".** El navegador del asistente
   solo refresca la tinta electrónica cada 2 cargas de página (`REFRESH_COUNTER 2` en
   `WebWizard.cpp`). Por eso la landing redirige sola a `/?paso=2` tras 2 segundos. En
-  nuestra prueba, antes de añadir esa redirección, la pantalla se quedó en blanco, pero
+  mi prueba, antes de añadir esa redirección, la pantalla se quedó en blanco, pero
   el lector **quedó activado** igualmente: lo importante es que las 6 imágenes se
   descarguen con `200`.
 - **El lector no se conecta al AP.** Comprueba la contraseña. El AP usa 2,4 GHz,
@@ -191,7 +191,7 @@ Cervantes 3 y 4. Para que las pantallas de tu lector usen imágenes propias, pon
 
 ## Diccionarios
 
-Esto es lo que sabemos, a partir del [código fuente que BQ publicó](https://github.com/bq/cervantes)
+Esto es lo que sé, a partir del [código fuente que BQ publicó](https://github.com/bq/cervantes)
 y de las pruebas con un Cervantes 3:
 
 - Los ficheros de diccionario (`.dix`) **sobreviven al reseteo de fábrica**. La lista de
